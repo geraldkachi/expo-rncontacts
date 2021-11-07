@@ -14,4 +14,4 @@ web-build/
 
 # .env
 
-.env
+config.bat
